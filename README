@@ -1,0 +1,58 @@
+Studio System
+
+Monorepo para gestão de clientes e documentos do estúdio.
+Contém backend (NestJS) e frontend (web).
+
+📂 Estrutura
+
+studio-system/
+  backend/     # API NestJS
+  web/          # Frontend (ex.: Next.js) — a criar
+  docker-compose.yml   # Serviços de desenvolvimento (Postgres + MinIO)
+
+🚀 Como começar
+1. Subir serviços locais (Postgres + MinIO)
+
+docker compose up -d
+
+2. Backend
+
+cd backend
+cp .env.example .env # cria e preenche variáveis de ambiente
+pnpm install
+pnpm run start:dev # arranca em http://localhost:4000
+
+3. Frontend (quando existir)
+
+cd web
+pnpm install
+pnpm dev
+
+⚙️ Variáveis de ambiente
+
+Todas as variáveis estão em .env.example.
+
+Nunca commits de .env reais.
+
+Para gerar DOCS_AES_KEY:
+openssl rand -base64 32
+
+🛠️ Scripts úteis (backend)
+
+pnpm run start:dev → desenvolvimento
+pnpm run build → build produção
+pnpm run start:prod → arranque produção (dist/)
+pnpm run test → unit tests
+pnpm run test:e2e → e2e tests
+
+📌 Notas
+
+main → branch de produção
+
+develop → branch de desenvolvimento
+
+Usa commits claros: feat:, fix:, chore:, docs:
+
+🔒 Licença
+
+Projeto privado.

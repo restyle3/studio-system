@@ -1,5 +1,59 @@
-/backend/node_modules
-/backend/dist
+# --- Monorepo: Studio System ---
+
+# Node / pnpm
+**/node_modules
+**/pnpm-debug.log*
+**/npm-debug.log*
+**/yarn-error.log*
+
+# Builds
+**/dist
+**/.next
+**/build
+
+# Coverage / tests
+**/coverage
+**/.nyc_output
+**/junit.xml
+**/jest-stare/
+**/.eslintcache
+
+# Envs (apenas exemplos ficam)
 **/.env
 **/.env.*
 !.env.example
+backend/.env.example
+web/.env.example
+
+# IDEs
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+/.idea
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.AppleDouble
+.LSOverride
+Icon?
+.Trashes
+
+# TypeScript
+**/*.tsbuildinfo
+
+# Docker (locais)
+docker-compose.override.yml
+.docker/
+*.tar
+
+# Caches comuns
+**/.cache
+**/.tscache
+**/.rpt2_cache/
+**/.typeorm-cache
